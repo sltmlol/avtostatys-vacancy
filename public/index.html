@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карьера в Автостатус — Вакансии автошколы в Кемерово</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Days+One&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- шапка -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="logo.png" alt="Автостатус" class="logo-img">  
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#vacancies">Вакансии</a></li>
+                <li class="nav-item"><a class="nav-link" href="#benefits">Преимущества</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                <li class="nav-item"><a class="btn btn-primary-custom ms-2" href="#contact">Откликнуться</a></li>
+                <li class="nav-item"><button class="btn btn-outline-custom ms-2" id="adminLoginBtn">Вход для сотрудников</button></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-7" data-aos="fade-right">
+                <div class="hero-badge">🏆 Лучшая автошкола 2025 года!</div>
+                <h1 class="hero-title">Стань частью команды <span>«Автостатус»</span></h1>
+                <p class="hero-subtitle">Инструкторы, преподаватели, мастера производственного обучения. Мы создаём лучшие условия для работы и роста.</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    <a href="#vacancies" class="btn btn-primary-custom"><i class="bi bi-search"></i> Вакансии</a>
+                </div>
+                <div class="row mt-5">
+                    <div class="col-4">
+                        <div class="stat-number" style="color: var(--octarine); font-size: 44px; font-weight: 800;">1</div>
+                        <div style="color: rgba(255,255,255,0.7);">лицензированная сеть автошкол</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="stat-number" style="color: var(--octarine); font-size: 44px; font-weight: 800;">2</div>
+                        <div style="color: rgba(255,255,255,0.7);">лучшая школа РФ два года подряд</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="stat-number" style="color: var(--octarine); font-size: 44px; font-weight: 800;">3</div>
+                        <div style="color: rgba(255,255,255,0.7);">обучаем на все категории</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5" data-aos="fade-left">
+                <div class="hero-image-wrapper">
+                    <img src="123.webp" alt="Команда Автостатус" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- преимущества -->
+<section class="py-5" id="benefits">
+    <div class="container py-5">
+        <h2 class="section-title text-center mb-5 section-title-center" data-aos="fade-up">Почему работа у нас</h2>
+        <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="bi bi-shield-check"></i></div>
+                    <h4>Стабильность и соцпакет</h4>
+                    <p>Официальное трудоустройство, полный соцпакет, своевременные выплаты.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="bi bi-car-front"></i></div>
+                    <h4>Современный автопарк 2025 года</h4>
+                    <p>Новые автомобили, полное техническое обслуживание.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="bi bi-people"></i></div>
+                    <h4>Команда профессионалов</h4>
+                    <p>Дружный коллектив, методическая поддержка, наставничество.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-light" id="vacancies">
+    <div class="container py-5">
+        <h2 class="section-title text-center mb-5 section-title-center" data-aos="fade-up">Открытые вакансии</h2>
+        <div class="vacancies-container" id="vacanciesContainer">
+            <div class="text-center py-5"><div class="spinner-border text-primary"></div><p>Загрузка...</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- МИССИЯ И О НАС -->
+<section class="mission-section" id="about">
+    <div class="container">
+        <h2 class="mission-title" data-aos="fade-up">МЫ ПОМОГАЕМ ЛЕГКО И РЕЗУЛЬТАТИВНО<br>ПРОЙТИ УВЛЕКАТЕЛЬНЫЙ ПУТЬ<br>В МИР АВТОЛЮБИТЕЛЕЙ И <span>ПРОФЕССИОНАЛОВ</span></h2>   
+        <div class="stats-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-item">
+                <div class="stat-number">172</div>
+                <div class="stat-label">единиц техники</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">сдают с первого раза</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">150+</div>
+                <div class="stat-label">опытных инструкторов</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">36</div>
+                <div class="stat-label">учебных офисов</div>
+            </div>
+        </div>
+        
+        <div class="results-grid" data-aos="fade-up" data-aos-delay="200">
+            <div class="result-card"><p><strong>✓ Каждый курсант получает права и уверенность за рулем.</strong></p></div>
+            <div class="result-card"><p><strong>✓ Обучение ориентировано не только на сдачу экзамена, а на реальное вождение в городе.</strong></p></div>
+            <div class="result-card"><p><strong>✓ Каждый курсант обретает свободу в передвижении, работе и образе жизни.</strong></p></div>
+        </div>
+        
+        <div class="quality-grid" data-aos="fade-up" data-aos-delay="300">
+            <div class="quality-item"><i class="bi bi-graph-up"></i><h4>Высокие технологии</h4><p>Использование современных методик обучения</p></div>
+            <div class="quality-item"><i class="bi bi-mortarboard"></i><h4>Обучение персонала</h4><p>Беспрерывное обучение инструкторов и преподавателей</p></div>
+            <div class="quality-item"><i class="bi bi-car-front"></i><h4>Обновление автопарка</h4><p>Регулярное обновление автомобилей</p></div>
+        </div>
+        
+        <div class="text-center mb-5" data-aos="fade-up">
+            <p style="font-size: 20px; font-weight: 600;">Учиться просто — когда за этим стоят профессионалы.</p>
+        </div>
+        
+        <h3 class="text-center mb-4" style="font-family: 'Days One', sans-serif; font-size: 32px;" data-aos="fade-up">НАШ ВНУТРЕННИЙ КОД</h3>
+        
+        <div class="code-grid" data-aos="fade-up" data-aos-delay="100">
+            <div class="code-card">
+                <h4>УЧИТЬСЯ — ЛЕГКО И ИНТЕРЕСНО</h4>
+                <p>Обучение построено шаг за шагом, от простого к сложному. Мы делаем процесс увлекательным, понятным и отвечаем на любые вопросы столько раз, сколько это необходимо.</p>
+            </div>
+            <div class="code-card">
+                <h4>КОМФОРТ — В КАЖДОЙ ДЕТАЛИ</h4>
+                <p>Чистые авто, уютные классы, тёплая атмосфера и искренняя улыбка при встрече — всё для того, чтобы клиент чувствовал себя как дома.</p>
+            </div>
+            <div class="code-card">
+                <h4>КАЖДЫЙ ВОПРОС — ДО РЕШЕНИЯ</h4>
+                <p>Мы не отпускаем клиента, пока его проблема не решена. Сомнения превращаем в доверие — бонусами, вниманием, заботой.</p>
+            </div>
+            <div class="code-card">
+                <h4>ОТКРЫТОСТЬ И ПОДДЕРЖКА — НАША СРЕДА</h4>
+                <p>Здесь нет места минимуму и осуждению. Мы слушаем, благодарим за обратную связь, честно говорим об ошибках и всегда готовы помочь друг другу.</p>
+            </div>
+            <div class="code-card">
+                <h4>ОБЩЕНИЕ — С ВОВЛЕЧЁННОСТЬЮ И РАДОСТЬЮ</h4>
+                <p>Наши менеджеры и инструкторы всегда на связи, всегда в теме и всегда — с позитивом. Потому что нам важно не просто обучить, а вдохновить.</p>
+            </div>
+        </div>
+        
+        <div class="mission-footer" data-aos="fade-up">
+            <h3>Просто — не потому что легко</h3>
+            <p style="font-size: 18px;">ПОТОМУ ЧТО С НАМИ</p>
+        </div>
+    </div>
+</section>
+<!-- отзывы -->
+<section class="py-5" style="background: #CBD802;">
+    <div class="container py-5">
+    <h2 class="section-title text-center mb-5 section-title-center">Отзывы сотрудников</h2>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="testimonial-card"><p>«Работать в «Автостатусе» — это больше, чем просто учить людей водить машину. Это быть частью большой и дружной команды,где ценят каждого. Я пришел сюда инструктором совсем недавно и ни разу не пожалел о своем выборе. Если вы ищете автошколу для обучения или работы — вам точно сюда!»</p>
+                <div>
+                    <strong>Мастер производственного обучения</strong><br>
+                    <small>Работаю 3-5 лет, Новосибирск, сентябрь 2025</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="testimonial-card"><p>«Современные уютные учебные классы, оборудованы всем необходимым: от магнитной доски до плазменного экрана. Компания всё время развивается и у нас есть возможность для постоянного профессионального роста. Отличный коллектив, адекватное руководство, которое всегда поддержит.»</p>
+                <div>
+                    <strong>Преподаватель</strong><br>
+                    <small>Работал 1-2 года, Новосибирск, март 2026</small>
+                </div>
+            </div>
+        </div> 
+        <div class="col-md-6">
+            <div class="testimonial-card"><p>«Адекватное руководство. Отличная команда, детальная и комфортная адаптация для новых сотрудников. Зарплата всегда во время. Если есть запрос на какой то инструмент (сервис, курсы) для работы всегда идут на встречу.»</p>
+                <div>
+                    <strong>Руководитель отдела маркетинга</strong><br>
+                    <small>Работаю в компании, Новосибирск, февраль 2025</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="testimonial-card"><p>«Хорошая команда, отзывчивый коллектив, который понимает чем занимается, нет лишней бюрократии, работа построена на доверительных отношениях. Руководство дает свободу действий и при этом всегда открыто для вопросов.»</p>
+                <div>
+                    <strong>Отзыв сотрудника</strong><br>
+                    <small>Работаю в компании, Новосибирск, октябрь 2023</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+<!-- форма для отклика -->
+<section class="py-5 bg-light" id="contact">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="contact-form">
+                    <h2 class="section-title text-center mb-4 section-title-center">Откликнуться на вакансию</h2>
+                    <form id="contactForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3"><input type="text" class="form-control" id="contactName" placeholder="Ваше имя" required></div>
+                            <div class="col-md-6 mb-3"><input type="tel" class="form-control" id="contactPhone" placeholder="Телефон" required></div>
+                            <div class="col-12 mb-3"><select class="form-select" id="contactVacancy" required><option disabled selected>Желаемая должность</option></select></div>
+                            <div class="col-12 mb-4"><textarea class="form-control" id="contactMessage" rows="4" placeholder="Опыт, образование"></textarea></div>
+                            <div class="col-12"><button type="submit" class="btn btn-primary-custom w-100 py-3"><i class="bi bi-send"></i> Отправить резюме</button></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- вход в админку -->
+<div class="modal fade" id="adminLoginModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h5 class="modal-title">Вход в админ-панель</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <form id="adminLoginForm">
+                    <div class="mb-3"><label>Логин</label><input type="text" class="form-control" id="loginUsername" required></div>
+                    <div class="mb-3"><label>Пароль</label><input type="password" class="form-control" id="loginPassword" required></div>
+                    <button type="submit" class="btn btn-primary-custom w-100">Войти</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- увед -->
+<div class="toast-notification"></div>
+<!-- подвал -->
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4"><img src="logo2.png" alt="Автостатус" style="height: 48px; margin-bottom: 16px;"><p class="small">Лицензированная автошкола<br>© 2026 Автостатус</p></div>
+            <div class="col-lg-4"><h6>Контакты</h6><p class="small">8 (384) 221-59-84<br>avtostatuskem@yandex.ru<br>Пн–Пт 9:00–18:00</p></div>
+            <div class="col-lg-4"><h6>Города</h6><ul class="list-unstyled small"><li>Кемерово</li><li>Екатеринбург</li><li>Новосибирск</li><li>Тюмень</li></ul></div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    const API_URL = window.location.origin;
+    AOS.init({ duration: 800, once: true });
+
+    function showNotification(msg, type) {
+        const container = document.querySelector('.toast-notification');
+        const alertClass = type === 'success' ? 'alert-success' : 'alert-danger';
+        const el = document.createElement('div');
+        el.className = `alert ${alertClass} alert-dismissible fade show`;
+        el.innerHTML = `${msg}<button type="button" class="btn-close" data-bs-dismiss="alert"></button>`;
+        container.appendChild(el);
+        setTimeout(() => el.remove(), 3000);
+    }
+
+    function toggleDetails(id) {
+        const details = document.getElementById(`details-${id}`);
+        const icon = document.getElementById(`expand-icon-${id}`);
+        if (details.classList.contains('expanded')) {
+            details.classList.remove('expanded');
+            icon.classList.replace('bi-chevron-up', 'bi-chevron-down');
+        } else {
+            details.classList.add('expanded');
+            icon.classList.replace('bi-chevron-down', 'bi-chevron-up');
+        }
+    }
+
+    async function loadVacancies() {
+        try {
+            const res = await fetch(`${API_URL}/api/vacancies`);
+            const vacancies = await res.json();
+            const container = document.getElementById('vacanciesContainer');
+            if (!vacancies.length) { container.innerHTML = '<div class="alert alert-info text-center">Нет открытых вакансий</div>'; return; }
+            
+            container.innerHTML = vacancies.map((v, i) => {
+                const responsibilities = v.responsibilities ? v.responsibilities.split('|') : [];
+                const requirements = v.requirements ? v.requirements.split('|') : [];
+                return `
+                <div class="vacancy-card" data-aos="fade-up" data-aos-delay="${i * 50}">
+                    <div class="vacancy-main" onclick="toggleDetails(${v.id})">
+                        <div class="vacancy-header">
+                            <div><h3 class="vacancy-title">${escapeHtml(v.title)}</h3><div class="vacancy-location"><i class="bi bi-geo-alt-fill"></i> Кемерово</div></div>
+                            <div class="vacancy-salary">${escapeHtml(v.salary)} ₽ <small>/ ${v.salary_type || 'мес'}</small></div>
+                        </div>
+                        <div class="vacancy-short-desc">${escapeHtml(v.short_description) || (v.description ? v.description.substring(0, 100) + '...' : 'Подробности при собеседовании')}</div>
+                        <div class="vacancy-expand"><button class="expand-btn" onclick="event.stopPropagation(); toggleDetails(${v.id})"><span>Подробнее</span><i class="bi bi-chevron-down" id="expand-icon-${v.id}"></i></button><div class="vacancy-date"><i class="bi bi-calendar3"></i> ${new Date(v.created_at).toLocaleDateString('ru-RU')}</div></div>
+                    </div>
+                    <div class="vacancy-details" id="details-${v.id}">
+                        <div class="details-content">
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6"><div class="details-card"><div class="details-title"><i class="bi bi-list-check"></i> Обязанности</div><ul class="details-list">${responsibilities.length ? responsibilities.map(r => `<li><i class="bi bi-check-circle-fill"></i> ${escapeHtml(r)}</li>`).join('') : '<li>Информация уточняется</li>'}</ul></div></div>
+                                <div class="col-md-6"><div class="details-card"><div class="details-title"><i class="bi bi-star-fill"></i> Требования</div><ul class="details-list">${requirements.length ? requirements.map(r => `<li><i class="bi bi-check-circle-fill"></i> ${escapeHtml(r)}</li>`).join('') : '<li>Информация уточняется</li>'}</ul></div></div>
+                            </div>
+                            ${v.description ? `<div class="details-section mt-3"><div class="details-title"><i class="bi bi-info-circle-fill"></i> Дополнительно</div><div class="description-text">${escapeHtml(v.description)}</div></div>` : ''}
+                            <div class="text-center mt-4"><button class="apply-btn" onclick="applyForVacancy(${v.id}, '${escapeHtml(v.title)}')"><i class="bi bi-send"></i> Откликнуться</button></div>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+            
+            const select = document.getElementById('contactVacancy');
+            select.innerHTML = '<option disabled selected>Желаемая должность</option>' + vacancies.map(v => `<option value="${v.id}">${escapeHtml(v.title)}</option>`).join('');
+        } catch(e) { 
+            console.error(e); 
+            document.getElementById('vacanciesContainer').innerHTML = '<div class="alert alert-danger">Ошибка загрузки</div>';
+        }
+    }
+
+    function escapeHtml(str) { if(!str) return ''; return str.replace(/[&<>]/g, m => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;' }[m])); }
+    window.applyForVacancy = (id, title) => { document.getElementById('contact').scrollIntoView({behavior:'smooth'}); const sel = document.getElementById('contactVacancy'); for(let opt of sel.options) if(opt.value == id) opt.selected = true; showNotification(`Вы выбрали: ${title}`, 'success'); };
+
+    document.getElementById('contactForm')?.addEventListener('submit', async e => { e.preventDefault(); const data = { vacancy_id: document.getElementById('contactVacancy').value, applicant_name: document.getElementById('contactName').value, applicant_phone: document.getElementById('contactPhone').value, applicant_message: document.getElementById('contactMessage').value }; if(!data.vacancy_id) return showNotification('Выберите вакансию', 'danger'); const res = await fetch(`${API_URL}/api/responses`, { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data) }); if(res.ok) { showNotification('Отклик отправлен!', 'success'); e.target.reset(); } else showNotification('Ошибка', 'danger'); });
+    document.getElementById('adminLoginBtn')?.addEventListener('click', () => new bootstrap.Modal(document.getElementById('adminLoginModal')).show());
+    document.getElementById('adminLoginForm')?.addEventListener('submit', async e => { e.preventDefault(); const res = await fetch(`${API_URL}/api/admin/login`, { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ login: document.getElementById('loginUsername').value, password: document.getElementById('loginPassword').value }) }); const data = await res.json(); if(data.success) { showNotification('Вход выполнен', 'success'); setTimeout(() => location.href='/admin.html', 1000); } else showNotification('Неверный логин/пароль', 'danger'); });
+    document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', function(e) { e.preventDefault(); const t = document.querySelector(this.getAttribute('href')); t?.scrollIntoView({behavior:'smooth'}); }));
+    loadVacancies();
+</script>
+</body>
+</html>

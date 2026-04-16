@@ -1,0 +1,391 @@
+/* Цветовая схема */
+:root {
+    --deep-navy: #1B263F;
+    --octarine: #CBD802;
+    --primary-red: #00b9f7;
+    --pearl-white: #f0f7f8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--pearl-white);
+    color: var(--deep-navy);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .hero-title, .section-title, .mission-title, .code-card h4, .mission-footer h3 {
+    font-family: 'Days One', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+/* Навбар */
+.navbar {
+    background: var(--pearl-white);
+    padding: 12px 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.logo-img { height: 40px; }
+
+.nav-link {
+    font-weight: 600;
+    color: var(--deep-navy);
+    transition: color 0.2s;
+    padding: 10px 0;
+}
+
+.nav-link:hover { color: var(--primary-red); }
+
+/* Бургер-меню на мобильных - увеличенные отступы */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        padding: 20px 0;
+    }
+    .nav-link {
+        padding: 14px 0;
+        font-size: 16px;
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .navbar-nav {
+        gap: 8px;
+    }
+}
+
+/* Кнопки */
+.btn-primary-custom, .apply-btn {
+    background: var(--primary-red);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 40px;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.btn-primary-custom:hover, .apply-btn:hover {
+    background: #036197;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.btn-outline-custom {
+    background: transparent;
+    color: var(--deep-navy);
+    border: 2px solid var(--deep-navy);
+    padding: 8px 22px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 40px;
+    transition: all 0.3s;
+}
+
+.btn-outline-custom:hover {
+    background: var(--deep-navy);
+    color: var(--pearl-white);
+}
+
+/* Герой */
+.hero-section {
+    background: var(--deep-navy);
+    color: var(--pearl-white);
+    padding: 100px 0 60px;
+    margin-top: 68px;
+}
+
+.hero-badge {
+    background: rgba(203, 216, 2, 0.2);
+    border-left: 3px solid var(--octarine);
+    padding: 6px 16px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.hero-title { font-size: 36px; margin-bottom: 20px; }
+.hero-title span { color: var(--octarine); }
+.hero-subtitle { font-size: 16px; margin-bottom: 28px; opacity: 0.9; }
+
+/* Секции */
+.section-title {
+    font-size: 28px;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--primary-red);
+    margin-top: 12px;
+}
+
+.section-title-center:after { margin-left: auto; margin-right: auto; }
+
+/* Карточки преимуществ */
+#benefits {
+    background: var(--octarine);
+}
+.benefit-card {
+    background: white;
+    padding: 24px 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid #e5e5e5;
+    transition: all 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-red);
+}
+
+.benefit-icon {
+    width: 56px;
+    height: 56px;
+    background: #cad80250;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+}
+
+.benefit-icon i { font-size: 24px; color: var(--primary-red); }
+.benefit-card h4 { font-size: 18px; margin-bottom: 12px; flex-shrink: 0; }
+.benefit-card p { font-size: 14px; line-height: 1.5; color: #666; margin: 0; flex-grow: 1; }
+
+/* Вакансии */
+
+.vacancies-container { max-width: 100%; margin: 0 auto; padding: 0 16px;}
+.vacancy-card { background: white; border-radius: 20px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border: 1px solid #e5e5e5; overflow: hidden; }
+.vacancy-main { padding: 20px; cursor: pointer; transition: background 0.2s; }
+.vacancy-main:hover { background: #e0edf0; }
+.vacancy-header { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+.vacancy-title { font-family: 'Days One', sans-serif; font-size: 18px; color: var(--deep-navy); }
+.vacancy-location { font-size: 13px; color: #666; display: flex; align-items: center; gap: 6px; }
+.vacancy-location i { color: var(--primary-red); }
+.vacancy-salary { font-size: 22px; font-weight: 800; color: var(--primary-red); }
+.vacancy-salary small { font-size: 12px; font-weight: 500; color: #666; }
+.vacancy-short-desc { font-size: 14px; color: #666; margin: 12px 0; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.vacancy-expand { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid #eee; }
+.expand-btn { background: none; border: none; color: var(--primary-red); font-size: 12px; font-weight: 600; display: flex; align-items: center; gap: 5px; cursor: pointer; }
+.vacancy-date { font-size: 11px; color: #999; }
+
+/* Раскрывающаяся часть */
+.vacancy-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    background: #fafaf8;
+    border-top: 1px solid transparent;
+}
+
+.vacancy-details.expanded {
+    max-height: 2000px; /* Увеличенный запас для длинного контента */
+    border-top-color: #eee;
+}
+.details-content { padding: 20px; }
+.details-title { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--deep-navy); margin-bottom: 16px; padding-bottom: 8px; border-bottom: 2px solid var(--primary-red); }
+.details-title i { font-size: 20px; color: var(--primary-red); }
+.details-list { list-style: none; padding: 0; margin: 0; }
+.details-list li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; font-size: 14px; color: #4a4a4a; border-bottom: 1px solid #f0f0f0; }
+.details-list li:last-child { border-bottom: none; }
+.details-list li i { color: var(--primary-red); margin-top: 2px; }
+.description-text { font-size: 14px; line-height: 1.6; color: #4a4a4a; background: #f9f9f9; padding: 16px; border-radius: 12px; }
+.details-card { background: white; border-radius: 16px; padding: 20px; height: 100%; box-shadow: 0 2px 8px rgba(0,0,0,0.04); border: 1px solid #e5e5e5; }
+
+/* Секция Миссия */
+.mission-section { padding: 70px 0; background: #d5f3fd;}
+.mission-title { font-size: 42px; text-align: center; margin-bottom: 30px; color: var(--deep-navy); }
+.mission-title span { color: var(--primary-red); }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 30px; margin: 50px 0; text-align: center; }
+.stat-item { background: white; padding: 30px 20px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.3s; }
+.stat-item:hover { transform: translateY(-5px); }
+.stat-number { font-family: 'Days One', sans-serif; font-size: 48px; color: var(--primary-red); margin-bottom: 10px; }
+.stat-label { font-size: 14px; color: var(--deep-navy); font-weight: 500; }
+.results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin: 50px 0; }
+.result-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-left: 4px solid var(--primary-red); }
+.result-card p { font-size: 15px; color: #4a4a4a; margin: 0; }
+.code-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin: 50px 0; }
+.code-card { background: white; padding: 25px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: all 0.3s; }
+.code-card:hover { box-shadow: 0 8px 25px rgba(0,185,247,0.15); }
+.code-card h4 { font-size: 20px; color: var(--primary-red); margin-bottom: 15px; }
+.code-card p { font-size: 14px; line-height: 1.5; color: #4a4a4a; margin: 0; }
+.quality-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin: 40px 0; }
+.quality-item { text-align: center; padding: 25px; }
+.quality-item i { font-size: 40px; color: var(--primary-red); margin-bottom: 15px; }
+.quality-item h4 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.quality-item p { font-size: 14px; color: #666; }
+.mission-footer { text-align: center; margin-top: 50px; padding: 40px; background: var(--deep-navy); border-radius: 30px; color: white; }
+.mission-footer h3 { font-size: 28px; margin-bottom: 20px; }
+
+/* Отзывы */
+
+.testimonial-card { padding: 20px; background: white; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.testimonial-card p { font-size: 14px; line-height: 1.5; }
+
+/* Формы */
+.form-control, .form-select { padding: 10px 16px; font-size: 14px; border-radius: 30px; border: 1px solid #ddd; }
+.contact-form { background: white; padding: 50px; border-radius: 28px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+
+/* Футер */
+.footer { background: var(--deep-navy); color: #ccc; padding: 40px 0 24px; margin-top: 40px; }
+.footer h6 { font-size: 16px; margin-bottom: 12px; color: white; }
+.footer p, .footer ul { font-size: 12px; }
+.footer ul { list-style: none; padding: 0; }
+.footer a { color: #ccc; text-decoration: none; }
+.footer a:hover { color: var(--octarine); }
+
+/* Модальное окно */
+.modal-content { border-radius: 20px; }
+
+/* Уведомления */
+.toast-notification { position: fixed; bottom: 16px; right: 16px; left: 16px; z-index: 9999; }
+.toast-notification .alert { font-size: 13px; padding: 12px; margin-bottom: 8px; }
+
+/* Дополнительные элементы */
+.hero-image-wrapper { border-radius: 30px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.3); transition: all 0.3s; }
+.hero-image { width: 100%; height: auto; display: block; }
+.bonus-section { background: var(--octarine); color: var(--deep-navy); padding: 48px 40px; border-radius: 28px; margin: 40px 0; }
+.bonus-amount { font-size: 56px; font-weight: 800; }
+
+/* ===== АДАПТИВНОСТЬ ===== */
+@media (min-width: 768px) {
+    .logo-img { height: 48px; }
+    .hero-section { padding: 120px 0 80px; margin-top: 76px; }
+    .hero-title { font-size: 52px; }
+    .hero-subtitle { font-size: 18px; }
+    .section-title { font-size: 38px; }
+    .section-title:after { width: 70px; height: 4px; }
+    .vacancies-container { max-width: 900px; padding: 0; }
+    .vacancy-header { flex-direction: row; justify-content: space-between; align-items: flex-start; }
+    .vacancy-title { font-size: 22px; }
+    .vacancy-salary { text-align: right; font-size: 26px; }
+    .vacancy-main { padding: 28px; }
+    .details-content { padding: 28px; }
+    .apply-btn { width: auto; }
+    .footer .col-lg-4 { text-align: left; }
+    .toast-notification { left: auto; right: 20px; bottom: 20px; }
+}
+
+@media (max-width: 768px) {
+    .vacancy-card { margin-bottom: 16px; }
+    .vacancy-main { padding: 16px; }
+    .vacancy-title { font-size: 18px; }
+    .vacancy-salary { font-size: 20px; }
+    .vacancy-short-desc { font-size: 13px; margin: 10px 0; }
+    .details-content { padding: 16px; }
+    .details-card { padding: 12px; margin-bottom: 12px; }
+    .details-title { font-size: 15px; }
+    .details-list li { padding: 8px 0; font-size: 13px; }
+    .apply-btn { width: 100%; }
+    .mission-title { font-size: 32px; }
+    .stat-number { font-size: 36px; }
+    .stats-grid, .results-grid, .code-grid, .quality-grid { gap: 15px; }
+    .contact-form { padding: 24px; }
+}
+
+@media (max-width: 480px) {
+    .vacancy-main { padding: 12px; }
+    .vacancy-title { font-size: 16px; }
+    .vacancy-salary { font-size: 18px; }
+    .details-content { padding: 12px; }
+    .details-card { padding: 10px; }
+    .details-title { font-size: 14px; }
+    .hero-title { font-size: 28px; }
+    .section-title { font-size: 24px; }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+    .vacancy-details.expanded { max-height: 500px; overflow-y: auto; }
+}
+
+@media (hover: none) {
+    .vacancy-main:hover { background: transparent; }
+    .vacancy-main:active { background: #e0edf0; }
+}
+
+
+
+
+/* Наш внутренний код - вертикальное расположение */
+.code-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: 50px 0;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.code-card {
+    background: white;
+    padding: 28px 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.code-card:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 25px rgba(0,185,247,0.15);
+}
+
+.code-card h4 {
+    font-family: 'Days One', sans-serif;
+    font-size: 20px;
+    color: var(--primary-red);
+    margin-bottom: 12px;
+}
+
+.code-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a4a4a;
+    margin: 0;
+}
+
+/* Адаптация для мобильных */
+@media (max-width: 768px) {
+    .code-card {
+        padding: 20px;
+    }
+    
+    .code-card h4 {
+        font-size: 18px;
+    }
+    
+    .code-card p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .code-card {
+        padding: 16px;
+    }
+    
+    .code-card h4 {
+        font-size: 16px;
+    }
+}
